@@ -100,7 +100,6 @@ I like owning the whole flow: cleaning and shaping the data, testing the accurac
 ### 💬 Let's Connect
 
 [![Gmail](https://img.shields.io/badge/Email-beyzanurozdemir2100@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:beyzanurozdemir2100@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-beyzanurozdemirr-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/beyzanurozdemirr)
 
 <sub>✨ Always learning, always building. ✨</sub>
 
