@@ -8,7 +8,7 @@
 <rect x="36.0" y="102" width="174.4" height="100" rx="14" fill="#FFFFFF" fill-opacity=".035" stroke="#FFFFFF" stroke-opacity=".07"/>
 <rect x="36.0" y="124" width="3" height="56" rx="1.5" fill="url(#accent)"/>
 <text x="56.0" y="130" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1" fill="#A3AECB">CONTRIBUTIONS</text>
-<text x="56.0" y="168" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="32" font-weight="700" fill="#F1F4FF">114<tspan font-size="15" font-weight="500" fill="#A3AECB"></tspan></text>
+<text x="56.0" y="168" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="32" font-weight="700" fill="#F1F4FF">115<tspan font-size="15" font-weight="500" fill="#A3AECB"></tspan></text>
 <text x="56.0" y="188" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="12.5" fill="#7F8BB0">in the last 12 months</text>
 <rect x="224.4" y="102" width="174.4" height="100" rx="14" fill="#FFFFFF" fill-opacity=".035" stroke="#FFFFFF" stroke-opacity=".07"/>
 <rect x="224.4" y="124" width="3" height="56" rx="1.5" fill="url(#accent)"/>
@@ -60,8 +60,8 @@
 <path d="M551.2,378.0V362.8Q551.2,359.2 554.8,359.2H554.8Q558.4,359.2 558.4,362.8V378.0Z" fill="#4F8CFF"><title>Week of Nov 29, 2026: 8 contributions</title></path>
 <path d="M560.4,378.0V313.5Q560.4,309.9 564.1,309.9H564.1Q567.7,309.9 567.7,313.5V378.0Z" fill="#4F8CFF"><title>Week of Dec 6, 2026: 29 contributions</title></path>
 <text x="560.4" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Dec</text>
-<path d="M569.7,378.0V297.0Q569.7,293.4 573.4,293.4H573.4Q577.0,293.4 577.0,297.0V378.0Z" fill="#4F8CFF"><title>Week of Dec 13, 2026: 36 contributions</title></path>
-<text x="573.4" y="286.4" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F1F4FF">36</text>
+<path d="M569.7,378.0V294.7Q569.7,291.1 573.4,291.1H573.4Q577.0,291.1 577.0,294.7V378.0Z" fill="#4F8CFF"><title>Week of Dec 13, 2026: 37 contributions</title></path>
+<text x="573.4" y="284.1" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F1F4FF">37</text>
 <rect x="612" y="226" width="352" height="186" rx="14" fill="#FFFFFF" fill-opacity=".03" stroke="#FFFFFF" stroke-opacity=".07"/>
 <text x="632" y="256" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="15" font-weight="600" fill="#F1F4FF">Languages<tspan font-weight="400" fill="#A3AECB"> · share across projects</tspan></text>
 <circle cx="638" cy="285.5" r="4.5" fill="#3572A5"/>
