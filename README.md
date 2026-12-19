@@ -81,6 +81,14 @@ A **turbojet engine monitoring interface**, microcontroller prototypes, testing 
 <sub>🔄 This section updates itself: whatever I've worked on most recently shows up here automatically.</sub>
 
 <!-- PROJECTS:START -->
+<p align="center">
+  <a href="https://github.com/beyzanurozdemirr/telco-customer-churn"><img src="assets/projects/card-1.svg" width="49%" alt="telco-customer-churn - project"></a>
+  <a href="https://github.com/beyzanurozdemirr/music-app"><img src="assets/projects/card-2.svg" width="49%" alt="music-app - project"></a>
+  <a href="https://github.com/beyzanurozdemirr/otonom_atik_ayristirma"><img src="assets/projects/card-3.svg" width="49%" alt="otonom_atik_ayristirma - Kaggle veri seti ve MobileNetV2 (Transfer Learning) ile geliştirilen bu derin öğrenme projesi, atıkları kategorilerine göre sınıflandırır. Data Augmentation ve Fine-tuning ile optimize edilen model, kullanıcıların fotoğraf yükleyip anlık sonuç alabildiği interaktif bir Gradio/Flask arayüzüne sahiptir."></a>
+  <a href="https://github.com/beyzanurozdemirr/arayuz_tasarim"><img src="assets/projects/card-4.svg" width="49%" alt="arayuz_tasarim - project"></a>
+  <a href="https://github.com/beyzanurozdemirr/kim_milyoner_olmak_ister"><img src="assets/projects/card-5.svg" width="49%" alt="kim_milyoner_olmak_ister - Kullanıcı giriş sistemi, joker hakları ve zaman sınırlı cevaplama özelliklerine sahip bilgi yarışması oyunu."></a>
+  <a href="https://github.com/beyzanurozdemirr/portfolyositem"><img src="assets/projects/card-6.svg" width="49%" alt="portfolyositem - project"></a>
+</p>
 <!-- PROJECTS:END -->
 
 ## 🧰 Tech Stack
@@ -94,6 +102,7 @@ A **turbojet engine monitoring interface**, microcontroller prototypes, testing 
 #### ⚡ Recent Activity
 
 <!-- ACTIVITY:START -->
+- 🚀 Pushed to [telco-customer-churn](https://github.com/beyzanurozdemirr/telco-customer-churn) <sub>· Dec 14</sub>
 <!-- ACTIVITY:END -->
 
 ## 🧭 Experience & Learning
