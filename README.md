@@ -87,7 +87,7 @@ A **turbojet engine monitoring interface**, microcontroller prototypes, testing 
   <a href="https://github.com/beyzanurozdemirr/otonom_atik_ayristirma"><img src="assets/projects/card-3.svg" width="49%" alt="otonom_atik_ayristirma - Kaggle veri seti ve MobileNetV2 (Transfer Learning) ile geliştirilen bu derin öğrenme projesi, atıkları kategorilerine göre sınıflandırır. Data Augmentation ve Fine-tuning ile optimize edilen model, kullanıcıların fotoğraf yükleyip anlık sonuç alabildiği interaktif bir Gradio/Flask arayüzüne sahiptir."></a>
   <a href="https://github.com/beyzanurozdemirr/arayuz_tasarim"><img src="assets/projects/card-4.svg" width="49%" alt="arayuz_tasarim - project"></a>
   <a href="https://github.com/beyzanurozdemirr/kim_milyoner_olmak_ister"><img src="assets/projects/card-5.svg" width="49%" alt="kim_milyoner_olmak_ister - Kullanıcı giriş sistemi, joker hakları ve zaman sınırlı cevaplama özelliklerine sahip bilgi yarışması oyunu."></a>
-  <a href="https://github.com/beyzanurozdemirr/portfolyositem"><img src="assets/projects/card-6.svg" width="49%" alt="portfolyositem - This project was bootstrapped with Create React App."></a>
+  <a href="https://github.com/beyzanurozdemirr/portfolyositem"><img src="assets/projects/card-6.svg" width="49%" alt="portfolyositem - In the project directory, you can run:"></a>
 </p>
 <!-- PROJECTS:END -->
 
@@ -102,12 +102,12 @@ A **turbojet engine monitoring interface**, microcontroller prototypes, testing 
 #### ⚡ Recent Activity
 
 <!-- ACTIVITY:START -->
-- 📝 **[telco-customer-churn](https://github.com/beyzanurozdemirr/telco-customer-churn)** · [Update README.md](https://github.com/beyzanurozdemirr/telco-customer-churn/commit/1e0d8eeee794e25c03b9b1b34108f0741fea2c74) · <sub>Dec 14</sub>
-- 📝 **[telco-customer-churn](https://github.com/beyzanurozdemirr/telco-customer-churn)** · [Update README.md](https://github.com/beyzanurozdemirr/telco-customer-churn/commit/4fbf31e3888788cd78dd75424847f21a39ca917a) · <sub>Dec 14</sub>
-- 🚀 **[music-app](https://github.com/beyzanurozdemirr/music-app)** · [commit](https://github.com/beyzanurozdemirr/music-app/commit/4960f34575a98910ba8781db383e799b30aba389) · <sub>Aug 28</sub>
-- 🚀 **[music-app](https://github.com/beyzanurozdemirr/music-app)** · [commit](https://github.com/beyzanurozdemirr/music-app/commit/96d9e4e5a6791144c92db5f6b011385b89da962a) · <sub>Aug 25</sub>
-- 🚀 **[otonom\_atik\_ayristirma](https://github.com/beyzanurozdemirr/otonom_atik_ayristirma)** · [son](https://github.com/beyzanurozdemirr/otonom_atik_ayristirma/commit/81c455a95256d356fee6f51a5dd6f3d7c557fa96) · <sub>Feb 5</sub>
-- 🚀 **[otonom\_atik\_ayristirma](https://github.com/beyzanurozdemirr/otonom_atik_ayristirma)** · [last commit](https://github.com/beyzanurozdemirr/otonom_atik_ayristirma/commit/a1a03318ce61349780d653631be78691b950e74d) · <sub>Feb 5</sub>
+- 🚀 **[telco-customer-churn](https://github.com/beyzanurozdemirr/telco-customer-churn)** — [Colab kullanılarak oluşturuldu](https://github.com/beyzanurozdemirr/telco-customer-churn/commit/91fb02467033670229b3792e3230c1f579b65273) <sub>+4 more</sub> <sub>· Dec 14</sub>
+- 🎉 Started a new project: **[telco-customer-churn](https://github.com/beyzanurozdemirr/telco-customer-churn)** <sub>· Dec 14</sub>
+- 🚀 Pushed 1 commit to **[music-app](https://github.com/beyzanurozdemirr/music-app)** <sub>· Aug 28</sub>
+- 🚀 Pushed 1 commit to **[music-app](https://github.com/beyzanurozdemirr/music-app)** <sub>· Aug 25</sub>
+- 🚀 Pushed 2 commits to **[music-app](https://github.com/beyzanurozdemirr/music-app)** <sub>· Aug 24</sub>
+- 🚀 Pushed 1 commit to **[music-app](https://github.com/beyzanurozdemirr/music-app)** <sub>· Aug 20</sub>
 <!-- ACTIVITY:END -->
 
 ## 🧭 Experience & Learning
