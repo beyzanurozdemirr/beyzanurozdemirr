@@ -215,6 +215,10 @@ def collect():
     return data
 
 
+BOILERPLATE = ("create react app", "this project was generated", "this template should help", "bootstrapped with",
+               "getting started with", "welcome to your new", "this readme", "auto-generated", "lorem ipsum")
+
+
 def full_name(repo):
     return repo.get("full_name") or f"{USER}/{repo['name']}"
 
@@ -245,7 +249,7 @@ def readme_excerpt(text):
         clean = re.sub(r"(\*\*|__|`)", "", clean)
         clean = re.sub(r"(?<!\w)[*_](\S[^*_]*\S|\S)[*_](?!\w)", r"\1", clean)  # *em* / _em_
         clean = re.sub(r"\s+", " ", clean).strip()
-        if len(clean) >= 25:
+        if len(clean) >= 25 and not any(b in clean.lower() for b in BOILERPLATE):
             return clean[:300]
     return ""
 
@@ -453,7 +457,7 @@ def draw_card(repo):
         for k, line in enumerate(wrap(desc, 13.5, 352, 2)):
             p.append(f'<text x="24" y="{66 + k * 20}" font-family="{SANS}" font-size="13.5" fill="#C3CCE6">{esc(line)}</text>')
     else:
-        p.append(f'<text x="24" y="66" font-family="{SANS}" font-size="13.5" font-style="italic" fill="{INK_3}">No description yet</text>')
+        p.append(f'<text x="24" y="66" font-family="{SANS}" font-size="13.5" fill="{INK_3}">Open the repository to explore →</text>')
     # footer
     y = 128
     x = 24
@@ -524,37 +528,54 @@ def commit_icon(msg):
     return "🚀"
 
 
+GENERIC = re.compile(r"^(commit|commits|son|last commit|final|done|update|updates|changes|wip|test|asd+|\.+|"
+                     r"add files via upload|initial commit|first commit|(update|create)\s+readme|"
+                     r"(update|create|add|delete|rename)\s+\S+\.\w{1,6})$", re.I)
+
+
+def is_descriptive(msg):
+    return len(msg) >= 8 and not GENERIC.match(msg.strip())
+
+
 def activity_markdown(commits_by_repo, repos, today):
     url = {r["name"]: r["html_url"] for r in repos}
-    items = []
+    groups = {}                                   # (repo, day) -> commits of that day
     for name, commits in commits_by_repo.items():
         if name not in url:
             continue
         for c in commits or []:
             info = c.get("commit") or {}
-            msg = (info.get("message") or "").strip().splitlines()[0:1]
-            msg = msg[0].strip() if msg else ""
+            msg = ((info.get("message") or "").strip().splitlines() or [""])[0].strip()
             when = (info.get("author") or {}).get("date") or (info.get("committer") or {}).get("date")
-            if not msg or not when or msg.lower().startswith("merge "):
+            if not when or msg.lower().startswith("merge "):
                 continue
-            items.append((parse_ts(when), name, msg, c.get("html_url") or url[name]))
-    for r in repos:                                   # new repositories from the last ~4 months
+            ts = parse_ts(when)
+            groups.setdefault((name, ts.date()), []).append((ts, msg, c.get("html_url") or url[name]))
+    items = []
+    for (name, day), cs in groups.items():
+        cs.sort(reverse=True)
+        items.append((cs[0][0], name, cs))
+    for r in repos:                               # repositories created in the last ~4 months
         if r.get("created_at") and (today - parse_ts(r["created_at"]).date()).days <= 120:
-            items.append((parse_ts(r["created_at"]), r["name"], None, r["html_url"]))
+            items.append((parse_ts(r["created_at"]), r["name"], None))
     items.sort(key=lambda it: it[0], reverse=True)
 
-    lines, per_repo = [], {}
-    for when, name, msg, link in items:
-        if per_repo.get(name, 0) >= 2:                # keep the feed varied
-            continue
-        per_repo[name] = per_repo.get(name, 0) + 1
+    lines = []
+    for when, name, cs in items:
         repo = f"**[{md(name)}]({url[name]})**"
-        day = f"<sub>{fmt_date(when.date(), year=when.year != today.year)}</sub>"
-        if msg is None:
-            lines.append(f"- 🎉 Started a new project: {repo} · {day}")
+        day = f"<sub>· {fmt_date(when.date(), year=when.year != today.year)}</sub>"
+        if cs is None:
+            lines.append(f"- 🎉 Started a new project: {repo} {day}")
         else:
-            short = msg if len(msg) <= 72 else msg[:71].rstrip() + "…"
-            lines.append(f"- {commit_icon(msg)} {repo} · [{md(short)}]({link}) · {day}")
+            good = [c for c in cs if is_descriptive(c[1])]
+            n = len(cs)
+            if good:
+                ts, msg, link = good[0]
+                short = msg if len(msg) <= 72 else msg[:71].rstrip() + "…"
+                more = f" <sub>+{n - 1} more</sub>" if n > 1 else ""
+                lines.append(f"- {commit_icon(msg)} {repo} — [{md(short)}]({link}){more} {day}")
+            else:
+                lines.append(f"- 🚀 Pushed {n} commit{'s' if n != 1 else ''} to {repo} {day}")
         if len(lines) >= MAX_ACTIVITY:
             break
     if not lines:
