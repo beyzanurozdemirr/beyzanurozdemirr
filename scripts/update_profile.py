@@ -14,6 +14,7 @@ Only the Python standard library is used, so no install step is needed.
 
 Local test without network:  python scripts/update_profile.py --mock data.json
 """
+import base64
 import datetime as dt
 import html
 import json
@@ -31,6 +32,7 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
 MAX_PROJECTS = 6          # cards shown under "Latest Projects"
 MAX_ACTIVITY = 6          # lines shown under "Recent Activity"
+ACTIVITY_REPOS = 8        # how many recently pushed repos are checked for commits
 MAX_LANGUAGES = 5         # rows in the dashboard language panel
 # Repositories to keep off the profile (lower-case names). The profile repo
 # itself is always hidden.
@@ -192,12 +194,60 @@ def collect():
     except Exception as e:  # dashboard still renders, just without the calendar part
         print(f"! contribution calendar unavailable: {e}", file=sys.stderr)
         data["calendar"] = None
-    try:
-        data["events"] = rest(f"/users/{USER}/events/public?per_page=60")
-    except urllib.error.URLError as e:
-        print(f"! events unavailable: {e}", file=sys.stderr)
-        data["events"] = []
+    recent = sorted((r for r in data["repos"] if is_shown(r)), key=lambda r: r.get("pushed_at") or "", reverse=True)
+    # cards need a description: when a repo has none, its README's first paragraph is used
+    data["readmes"] = {}
+    for r in recent[:MAX_PROJECTS]:
+        if (r.get("description") or "").strip():
+            continue
+        try:
+            body = rest(f"/repos/{full_name(r)}/readme")
+            data["readmes"][r["name"]] = base64.b64decode(body.get("content", "")).decode("utf-8", "replace")
+        except (urllib.error.URLError, ValueError) as e:
+            print(f"  (no README for {r['name']}: {e})", file=sys.stderr)
+    # recent activity is built from real commits, so every line says what changed
+    data["commits"] = {}
+    for r in recent[:ACTIVITY_REPOS]:
+        try:
+            data["commits"][r["name"]] = rest(f"/repos/{full_name(r)}/commits?per_page=5&author={USER}")
+        except urllib.error.URLError as e:          # e.g. 409 for an empty repository
+            print(f"  (no commits for {r['name']}: {e})", file=sys.stderr)
     return data
+
+
+def full_name(repo):
+    return repo.get("full_name") or f"{USER}/{repo['name']}"
+
+
+def readme_excerpt(text):
+    """First real paragraph of a README, as plain text (headings, badges, images,
+    tables, lists and code are skipped)."""
+    paras, cur, in_code = [], [], False
+    for line in text.splitlines() + [""]:
+        st = line.strip()
+        if st.startswith(("```", "~~~")):
+            in_code = not in_code
+            st = ""
+        if in_code:
+            continue
+        skip = (not st or st.startswith(("#", "![", "[![", "<", "|", ">", "---", "***", "===", "- ", "* ", "+ "))
+                or re.match(r"^\d+[.)] ", st))
+        if skip:
+            if cur:
+                paras.append(" ".join(cur))
+                cur = []
+            continue
+        cur.append(st)
+    for para in paras:
+        clean = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", para)              # images
+        clean = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", clean)         # links -> text
+        clean = re.sub(r"<[^>]+>", "", clean)                            # inline html
+        clean = re.sub(r"(\*\*|__|`)", "", clean)
+        clean = re.sub(r"(?<!\w)[*_](\S[^*_]*\S|\S)[*_](?!\w)", r"\1", clean)  # *em* / _em_
+        clean = re.sub(r"\s+", " ", clean).strip()
+        if len(clean) >= 25:
+            return clean[:300]
+    return ""
 
 
 def is_shown(repo):
@@ -387,14 +437,18 @@ def draw_dashboard(m, langs, n_projects, stars, today):
     return "\n".join(p)
 
 
+def summary(repo):
+    return (repo.get("description") or "").strip() or repo.get("_readme_summary", "")
+
+
 def draw_card(repo):
     W, H = 400, 150
     name = repo["name"]
-    p = svg_open(W, H, f"{name}: {repo.get('description') or ''}")
+    desc = summary(repo)
+    p = svg_open(W, H, f"{name}: {desc}")
     p.append(f'<rect clip-path="url(#card)" x="0" y="0" width="4" height="{H}" fill="url(#accent)"/>')
     p.append(f'<g transform="translate(22,21)"><path d="{OCT_REPO}" fill="{INK_2}"/></g>')
     p.append(f'<text x="46" y="35" font-family="{SANS}" font-size="17" font-weight="700" fill="{LINK}">{esc(truncate(name, 17, 330))}</text>')
-    desc = (repo.get("description") or "").strip()
     if desc:
         for k, line in enumerate(wrap(desc, 13.5, 352, 2)):
             p.append(f'<text x="24" y="{66 + k * 20}" font-family="{SANS}" font-size="13.5" fill="#C3CCE6">{esc(line)}</text>')
@@ -434,7 +488,7 @@ def projects_markdown(repos):
         return '<p align="center"><sub>Projects will show up here as soon as they are pushed to GitHub.</sub></p>'
     out = ['<p align="center">']
     for i, r in enumerate(repos, 1):
-        alt = esc(f"{r['name']} - {r.get('description') or 'project'}")
+        alt = esc(f"{r['name']} - {summary(r) or 'project'}")
         out.append(f'  <a href="{esc(r["html_url"])}"><img src="assets/projects/card-{i}.svg" width="49%" alt="{alt}"></a>')
     out.append("</p>")
     return "\n".join(out)
@@ -450,65 +504,62 @@ def md(s):
     return re.sub(r"([\\`*_\[\]<>|])", r"\\\1", str(s))
 
 
-def activity_markdown(events):
-    lines, last = [], None
-    for e in events:
-        repo = (e.get("repo") or {}).get("name", "")
-        if not repo or repo.lower() == f"{USER}/{USER}".lower():
+COMMIT_ICONS = [
+    (("initial commit", "first commit", "ilk"), "🌱"),
+    (("fix", "bug", "düzelt", "hata"), "🐛"),
+    (("readme", "doc", "açıklama"), "📝"),
+    (("add", "create", "new", "ekle", "yeni"), "✨"),
+    (("model", "train", "accuracy", "eğit"), "🧠"),
+    (("data", "dataset", "veri", "csv"), "📊"),
+    (("update", "improve", "refactor", "güncelle", "düzenle"), "🔧"),
+    (("upload", "yükle"), "📦"),
+]
+
+
+def commit_icon(msg):
+    low = msg.lower()
+    for words, icon in COMMIT_ICONS:
+        if any(w in low for w in words):
+            return icon
+    return "🚀"
+
+
+def activity_markdown(commits_by_repo, repos, today):
+    url = {r["name"]: r["html_url"] for r in repos}
+    items = []
+    for name, commits in commits_by_repo.items():
+        if name not in url:
             continue
-        t, pl = e.get("type"), e.get("payload") or {}
-        day = parse_ts(e["created_at"]).date()
-        line = None
-        if t == "PushEvent":
-            n = pl.get("size") or pl.get("distinct_size") or len(pl.get("commits") or [])
-            key = ("push", repo, day)
-            if last and last[0] == key:          # merge pushes to the same repo on the same day
-                last[1] += n or 0
-                lines[-1] = push_line(repo, last[1], day)
+        for c in commits or []:
+            info = c.get("commit") or {}
+            msg = (info.get("message") or "").strip().splitlines()[0:1]
+            msg = msg[0].strip() if msg else ""
+            when = (info.get("author") or {}).get("date") or (info.get("committer") or {}).get("date")
+            if not msg or not when or msg.lower().startswith("merge "):
                 continue
-            last = [key, n or 0]
-            lines.append(push_line(repo, n, day))
-            if len(lines) >= MAX_ACTIVITY:
-                break
+            items.append((parse_ts(when), name, msg, c.get("html_url") or url[name]))
+    for r in repos:                                   # new repositories from the last ~4 months
+        if r.get("created_at") and (today - parse_ts(r["created_at"]).date()).days <= 120:
+            items.append((parse_ts(r["created_at"]), r["name"], None, r["html_url"]))
+    items.sort(key=lambda it: it[0], reverse=True)
+
+    lines, per_repo = [], {}
+    for when, name, msg, link in items:
+        if per_repo.get(name, 0) >= 2:                # keep the feed varied
             continue
-        if t == "CreateEvent":
-            rt = pl.get("ref_type")
-            if rt == "repository":
-                line = f"✨ Created a new repository {repo_link(repo)}"
-            elif rt == "tag":
-                line = f"🏷️ Tagged `{md(pl.get('ref'))}` in {repo_link(repo)}"
-        elif t == "PublicEvent":
-            line = f"🌍 Made {repo_link(repo)} public"
-        elif t == "ReleaseEvent":
-            rel = pl.get("release") or {}
-            line = f"📦 Released `{md(rel.get('tag_name', 'a new version'))}` of {repo_link(repo)}"
-        elif t == "PullRequestEvent":
-            pr = pl.get("pull_request") or {}
-            num = pl.get("number") or pr.get("number")
-            if pl.get("action") == "opened":
-                line = f"🔀 Opened pull request #{num} in {repo_link(repo)}"
-            elif pl.get("action") == "closed" and pr.get("merged"):
-                line = f"🎉 Merged pull request #{num} in {repo_link(repo)}"
-        elif t == "IssuesEvent" and pl.get("action") in ("opened", "closed"):
-            num = (pl.get("issue") or {}).get("number")
-            line = f"🐛 {pl['action'].capitalize()} issue #{num} in {repo_link(repo)}"
-        elif t == "WatchEvent":
-            line = f"⭐ Starred {repo_link(repo)}"
-        elif t == "ForkEvent":
-            line = f"🍴 Forked {repo_link(repo)}"
-        if line:
-            last = None
-            lines.append(f"- {line} <sub>· {fmt_date(day, year=False)}</sub>")
-            if len(lines) >= MAX_ACTIVITY:
-                break
+        per_repo[name] = per_repo.get(name, 0) + 1
+        repo = f"**[{md(name)}]({url[name]})**"
+        day = f"<sub>{fmt_date(when.date(), year=when.year != today.year)}</sub>"
+        if msg is None:
+            lines.append(f"- 🎉 Started a new project: {repo} · {day}")
+        else:
+            short = msg if len(msg) <= 72 else msg[:71].rstrip() + "…"
+            lines.append(f"- {commit_icon(msg)} {repo} · [{md(short)}]({link}) · {day}")
+        if len(lines) >= MAX_ACTIVITY:
+            break
     if not lines:
-        return "<sub>No public activity in the last 90 days yet. Time to push something! 🚀</sub>"
+        return "<sub>Nothing pushed recently. New commits will show up here automatically. 🚀</sub>"
     return "\n".join(lines)
-
-
-def push_line(repo, n, day):
-    what = f"Pushed {n} commit{'s' if n != 1 else ''} to" if n else "Pushed to"
-    return f"- 🚀 {what} {repo_link(repo)} <sub>· {fmt_date(day, year=False)}</sub>"
 
 
 # ------------------------------------------------------------------ main ---
@@ -534,6 +585,9 @@ def main(argv):
     shown = [r for r in data["repos"] if is_shown(r)]
     shown.sort(key=lambda r: r.get("pushed_at") or "", reverse=True)
     latest = shown[:MAX_PROJECTS]
+    for r in latest:
+        if not (r.get("description") or "").strip() and r["name"] in (data.get("readmes") or {}):
+            r["_readme_summary"] = readme_excerpt(data["readmes"][r["name"]])
     stars = sum(r.get("stargazers_count", 0) for r in shown)
     langs = language_shares({k: v for k, v in data["languages"].items() if any(r["name"] == k for r in shown)})
     m = calendar_metrics(data.get("calendar"))
@@ -549,7 +603,7 @@ def main(argv):
 
     text = README.read_text(encoding="utf-8")
     new = replace_section(text, "PROJECTS", projects_markdown(latest))
-    new = replace_section(new, "ACTIVITY", activity_markdown(data.get("events") or []))
+    new = replace_section(new, "ACTIVITY", activity_markdown(data.get("commits") or {}, shown, today))
     write_if_changed(README, new)
 
 
