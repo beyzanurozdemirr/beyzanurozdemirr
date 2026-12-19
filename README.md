@@ -1,16 +1,18 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=2E86DE&center=true&vCenter=true&width=700&lines=Hi,+I'm+Beyza+Nur+%C3%96zdemir+%F0%9F%91%8B;Computer+Engineering+Student;Machine+Learning+%7C+Data+Engineering;From+raw+data+to+real-world+impact" alt="Typing SVG" />
+<img src="assets/header.svg" width="100%" alt="Beyza Nur Özdemir · Computer Engineering Student · Machine Learning & Data Engineering">
 
-<br>
+<a href="https://github.com/beyzanurozdemirr"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=7AA2FF&center=true&vCenter=true&width=640&lines=Turning+raw+data+into+real-world+impact;Machine+Learning+%C2%B7+Data+Engineering+%C2%B7+Computer+Vision;Curious+about+aerospace+%26+defense+tech;Drawing+%26+volleyball+when+I%27m+offline" alt="Typing SVG"></a>
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:beyzanurozdemir2100@gmail.com)
+<a href="mailto:beyzanurozdemir2100@gmail.com"><img src="https://img.shields.io/badge/Email-beyzanurozdemir2100%40gmail.com-4F8CFF?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+<img src="https://img.shields.io/badge/Based%20in-T%C3%BCrkiye-22D3EE?style=flat-square" alt="Based in Türkiye">
+<img src="https://komarev.com/ghpvc/?username=beyzanurozdemirr&label=Profile%20views&color=8B5CF6&style=flat-square" alt="Profile views">
 
 </div>
 
----
-
 ## 👩‍💻 About Me
+
+I'm a computer engineering student who enjoys the whole life of data: from messy raw tables to models and reports people can actually use. My main focus is **machine learning**, **data engineering** and **computer vision**, and I'm also into **embedded systems**, **prototyping** and **aerospace & defense tech**.
 
 ```python
 class BeyzaNurOzdemir:
@@ -27,80 +29,122 @@ class BeyzaNurOzdemir:
         return "Bridge the gap between theoretical research and real-world impact."
 ```
 
----
+## 🔄 How I Work
 
-## 🔄 How I Work: My Data Pipeline
-
-```text
-  ┌────────────┐     ┌────────────┐     ┌────────────┐     ┌────────────┐     ┌────────────┐
-  │  RAW DATA  │ ──▶ │    ETL     │ ──▶ │  ANALYSIS  │ ──▶ │   MODEL    │ ──▶ │  INSIGHT   │
-  │            │     │ SQL/Pandas │     │ Visualize  │     │ ML / DL    │     │  Decision  │
-  └────────────┘     └────────────┘     └────────────┘     └────────────┘     └────────────┘
-```
+<img src="assets/pipeline.svg" width="100%" alt="My data pipeline: raw data → ETL (SQL, Pandas) → analysis and visualization → ML / DL model → insight and decision">
 
 I like owning the whole flow: cleaning and shaping the data, testing the accuracy and performance of my queries and scripts, and then turning the result into something people can read and use.
 
----
+## 🧪 What I've Built
 
-## 🧪 What I've Been Working On
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| 🧭 Area | 🛠️ What I did | ⚙️ Tools |
-|---|---|---|
-| **Machine Learning** | 5 core projects: classification, regression, clustering, association rules, anomaly detection | Python, KNIME |
-| **Data Engineering** | ETL workflows for 100 different scenarios, comparing SQL vs. Python for accuracy and speed | SQL, Pandas |
-| **Data Visualization** | Turned raw datasets into analytical, graphical reports | Python, KNIME |
-| **Embedded & R&D** | Turbojet engine monitoring interface, microcontroller prototypes, testing & validation | Python, PyQt/Tkinter |
+#### 🤖 Machine Learning
+5 core projects covering **classification, regression, clustering, association rules** and **anomaly detection**.
 
----
+`Python` `KNIME`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🔄 Data Engineering
+ETL workflows for **100 different scenarios**, comparing **SQL vs. Python** for accuracy and speed.
+
+`SQL` `Pandas`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 📊 Data Visualization
+Turned raw datasets into **analytical, graphical reports**.
+
+`Python` `KNIME`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🛩️ Embedded & R&D
+A **turbojet engine monitoring interface**, microcontroller prototypes, testing & validation.
+
+`Python` `PyQt / Tkinter`
+
+</td>
+</tr>
+</table>
+
+## 🚀 Latest Projects
+
+<sub>🔄 This section updates itself: whatever I've worked on most recently shows up here automatically.</sub>
+
+<!-- PROJECTS:START -->
+<!-- PROJECTS:END -->
 
 ## 🧰 Tech Stack
 
-<div align="center">
+<img src="assets/stack.svg" width="100%" alt="Tech stack: Python, SQL, C#, MATLAB, HTML5, CSS, React, TensorFlow, Pandas, NumPy, KNIME, Cisco Packet Tracer, Wireshark, Git, GitHub">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+## 📊 Live Dashboard
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![KNIME](https://img.shields.io/badge/KNIME-FDD800?style=for-the-badge&logo=knime&logoColor=black)
+<img src="assets/dashboard.svg" width="100%" alt="GitHub statistics: contributions, streaks, projects, stars and languages">
 
-![Cisco](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+#### ⚡ Recent Activity
 
-</div>
+<!-- ACTIVITY:START -->
+<!-- ACTIVITY:END -->
 
----
+## 🧭 Experience & Learning
 
-## 🚀 Experience
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- 🤖 **Data Science & Machine Learning Intern**, Lotus AI (Remote), 2026
-- 🛩️ **Design & Engineering Summer Intern**, Kesif R&D, Bursa, 2025
+#### 🚀 Experience
 
----
+🤖 **Data Science & Machine Learning Intern**<br>
+<sub>Lotus AI · Remote · 2026</sub>
 
-## 🎓 Learning Path
+🛩️ **Design & Engineering Summer Intern**<br>
+<sub>Kesif R&D · Bursa · 2025</sub>
 
-- 📘 Python and TensorFlow for Data Science, *BTK Academy*
-- 🧠 Machine Learning with Python
-- 🔄 End-to-End Data Science with KNIME
-- 🌐 CCNA: Introduction to Networks, *Cisco Networking Academy*
+</td>
+<td width="50%" valign="top">
 
----
+#### 🎓 Learning Path
+
+📘 **Python and TensorFlow for Data Science**<br>
+<sub>BTK Academy</sub>
+
+🧠 **Machine Learning with Python**
+
+🔄 **End-to-End Data Science with KNIME**
+
+🌐 **CCNA: Introduction to Networks**<br>
+<sub>Cisco Networking Academy</sub>
+
+</td>
+</tr>
+</table>
+
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beyzanurozdemirr/beyzanurozdemirr/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/beyzanurozdemirr/beyzanurozdemirr/output/snake-light.svg">
+  <img alt="Contribution snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/beyzanurozdemirr/beyzanurozdemirr/output/snake-dark.svg">
+</picture>
 
 <div align="center">
 
 ### 💬 Let's Connect
 
-[![Gmail](https://img.shields.io/badge/Email-beyzanurozdemir2100@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:beyzanurozdemir2100@gmail.com)
+Always happy to talk about data, machine learning projects and internships.
 
-<sub>✨ Always learning, always building. ✨</sub>
+<a href="mailto:beyzanurozdemir2100@gmail.com"><img src="https://img.shields.io/badge/Say%20hi-beyzanurozdemir2100%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
+
+<img src="assets/footer.svg" width="100%" alt="Always learning, always building">
 
 </div>

@@ -1,0 +1,75 @@
+# Keeps the profile README up to date on its own.
+#
+#  * Every 4 hours (and whenever you press "Run workflow" in the Actions tab)
+#    it reads your public repositories and redraws the "Latest Projects" cards,
+#    the dashboard and the "Recent Activity" list.
+#  * It also redraws the contribution snake and stores it on the `output` branch.
+#
+# Nothing needs to be configured: the built-in GITHUB_TOKEN is enough.
+
+name: Update profile
+
+on:
+  schedule:
+    - cron: "23 */4 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/**"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  readme:
+    name: Projects, dashboard & activity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Redraw the auto-updating sections
+        run: python3 scripts/update_profile.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit the changes (only if something changed)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets
+          if git diff --cached --quiet; then
+            echo "Everything is already up to date."
+            exit 0
+          fi
+          git commit -m "🤖 Refresh latest projects & stats"
+          git pull --rebase --quiet
+          git push
+
+  snake:
+    name: Contribution snake
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#8B5CF6&color_dots=#ebedf0,#c7d7fe,#93b4fd,#5b8def,#3b5bdb
+            dist/snake-dark.svg?palette=github-dark&color_snake=#F472B6&color_dots=#161b22,#1e3a8a,#2f5fd0,#4f8cff,#9ec2ff
+
+      - name: Publish the snake to the output branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/snake" && cp dist/*.svg "$RUNNER_TEMP/snake/"
+          cd "$RUNNER_TEMP/snake"
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "🐍 Update contribution snake"
+          git push -f -q "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output

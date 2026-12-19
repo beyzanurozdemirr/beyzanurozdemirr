@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="My data pipeline: raw data, ETL with SQL and Pandas, analysis and visualization, ML and DL models, insight and decision">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1022"/><stop offset="1" stop-color="#151436"/></linearGradient>
+  <linearGradient id="rail" gradientUnits="userSpaceOnUse" x1="110" y1="0" x2="890" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#7C83FF"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+  <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#FFFFFF" fill-opacity=".06"/></pattern>
+</defs>
+<style>
+  .rail{fill:none;stroke:url(#rail);stroke-width:2;stroke-opacity:.35}
+  .flow{fill:none;stroke:url(#rail);stroke-width:2.4;stroke-dasharray:2 18;stroke-linecap:round;animation:flow 1.2s linear infinite}
+  @keyframes flow{to{stroke-dashoffset:-40}}
+  .ring{animation:ping 3.75s ease-in-out infinite;opacity:.0}
+  @keyframes ping{0%,100%{opacity:0}8%{opacity:.9}30%{opacity:0}}
+  .icon{fill:none;stroke:#E8EEFF;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<rect width="1000" height="250" rx="22" fill="url(#bg)"/><rect width="1000" height="250" rx="22" fill="url(#dots)"/>
+<path class="rail" d="M110,100 L890,100"/><path class="flow" d="M110,100 L890,100"/>
+<circle r="5" fill="#22D3EE"><animateMotion dur="3.75s" begin="-0.0s" repeatCount="indefinite" path="M110,100 L890,100"/></circle>
+<circle r="5" fill="#A78BFA"><animateMotion dur="3.75s" begin="-1.25s" repeatCount="indefinite" path="M110,100 L890,100"/></circle>
+<circle r="5" fill="#F472B6"><animateMotion dur="3.75s" begin="-2.5s" repeatCount="indefinite" path="M110,100 L890,100"/></circle>
+<circle class="ring" cx="110" cy="100" r="52" fill="#22D3EE" fill-opacity=".18" stroke="#22D3EE" stroke-width="2" style="animation-delay:0.00s"/>
+<circle cx="110" cy="100" r="40" fill="#0F1530" stroke="#22D3EE" stroke-width="2.5"/>
+<circle cx="110" cy="100" r="33" fill="#22D3EE" fill-opacity=".12"/>
+<g class="icon" transform="translate(110,100)"><ellipse cx="0" cy="-11" rx="13" ry="5"/><path d="M-13 -11v22c0 2.8 5.8 5 13 5s13-2.2 13-5v-22"/><path d="M-13 0c0 2.8 5.8 5 13 5s13-2.2 13-5"/></g>
+<text x="110" y="176" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="18" font-weight="700" fill="#F1F4FF" letter-spacing="1">RAW DATA</text>
+<text x="110" y="201" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#93A0C4">collect &amp; explore</text>
+<text x="110" y="44" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#22D3EE" fill-opacity=".9">01</text>
+<circle class="ring" cx="305" cy="100" r="52" fill="#4F8CFF" fill-opacity=".18" stroke="#4F8CFF" stroke-width="2" style="animation-delay:0.88s"/>
+<circle cx="305" cy="100" r="40" fill="#0F1530" stroke="#4F8CFF" stroke-width="2.5"/>
+<circle cx="305" cy="100" r="33" fill="#4F8CFF" fill-opacity=".12"/>
+<g class="icon" transform="translate(305,100)"><path d="M-15 -13h30l-11 13v11l-8 4v-15z"/></g>
+<text x="305" y="176" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="18" font-weight="700" fill="#F1F4FF" letter-spacing="1">ETL</text>
+<text x="305" y="201" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#93A0C4">SQL · Pandas</text>
+<text x="305" y="44" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#4F8CFF" fill-opacity=".9">02</text>
+<circle class="ring" cx="500" cy="100" r="52" fill="#7C83FF" fill-opacity=".18" stroke="#7C83FF" stroke-width="2" style="animation-delay:1.76s"/>
+<circle cx="500" cy="100" r="40" fill="#0F1530" stroke="#7C83FF" stroke-width="2.5"/>
+<circle cx="500" cy="100" r="33" fill="#7C83FF" fill-opacity=".12"/>
+<g class="icon" transform="translate(500,100)"><path d="M-15 14h30"/><rect x="-12" y="0" width="6" height="10" rx="1.5"/><rect x="-3" y="-8" width="6" height="18" rx="1.5"/><rect x="6" y="-14" width="6" height="24" rx="1.5"/></g>
+<text x="500" y="176" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="18" font-weight="700" fill="#F1F4FF" letter-spacing="1">ANALYSIS</text>
+<text x="500" y="201" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#93A0C4">visualize &amp; test</text>
+<text x="500" y="44" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#7C83FF" fill-opacity=".9">03</text>
+<circle class="ring" cx="695" cy="100" r="52" fill="#A78BFA" fill-opacity=".18" stroke="#A78BFA" stroke-width="2" style="animation-delay:2.64s"/>
+<circle cx="695" cy="100" r="40" fill="#0F1530" stroke="#A78BFA" stroke-width="2.5"/>
+<circle cx="695" cy="100" r="33" fill="#A78BFA" fill-opacity=".12"/>
+<g class="icon" transform="translate(695,100)"><circle cx="-11" cy="-9" r="3.5"/><circle cx="-11" cy="9" r="3.5"/><circle cx="1" cy="0" r="3.5"/><circle cx="13" cy="-8" r="3.5"/><circle cx="13" cy="8" r="3.5"/><path d="M-7.8 -7.4l5.6 5.2M-7.8 7.4l5.6-5.2M4.4 -1.8l5.4-4M4.4 1.8l5.4 4"/></g>
+<text x="695" y="176" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="18" font-weight="700" fill="#F1F4FF" letter-spacing="1">MODEL</text>
+<text x="695" y="201" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#93A0C4">ML · DL</text>
+<text x="695" y="44" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#A78BFA" fill-opacity=".9">04</text>
+<circle class="ring" cx="890" cy="100" r="52" fill="#F472B6" fill-opacity=".18" stroke="#F472B6" stroke-width="2" style="animation-delay:3.52s"/>
+<circle cx="890" cy="100" r="40" fill="#0F1530" stroke="#F472B6" stroke-width="2.5"/>
+<circle cx="890" cy="100" r="33" fill="#F472B6" fill-opacity=".12"/>
+<g class="icon" transform="translate(890,100)"><path d="M-6 9h12M-4 14h8"/><path d="M-6 6c0-4-6-6-6-13a12 12 0 0 1 24 0c0 7-6 9-6 13z"/><path d="M0 -9v-3M-6 -3h-3M6 -3h3" stroke-opacity=".7"/></g>
+<text x="890" y="176" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="18" font-weight="700" fill="#F1F4FF" letter-spacing="1">INSIGHT</text>
+<text x="890" y="201" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#93A0C4">decision</text>
+<text x="890" y="44" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F472B6" fill-opacity=".9">05</text>
+<rect x=".5" y=".5" width="999" height="249" rx="22" fill="none" stroke="#FFFFFF" stroke-opacity=".08"/></svg>
