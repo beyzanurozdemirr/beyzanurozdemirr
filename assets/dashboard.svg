@@ -3,7 +3,7 @@
 <rect width="1000" height="440" rx="18" fill="url(#bg)"/>
 <style>.live{animation:pulse 2s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}</style>
 <text x="36" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="22" font-weight="700" fill="#F1F4FF">GitHub in numbers</text>
-<text x="36" y="78" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="13.5" fill="#A3AECB">Redrawn automatically by GitHub Actions · last update Dec 19, 2026</text>
+<text x="36" y="78" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="13.5" fill="#A3AECB">Redrawn automatically by GitHub Actions · last update Dec 20, 2026</text>
 <rect x="820" y="34" width="144" height="28" rx="14" fill="#34D399" fill-opacity=".12" stroke="#34D399" stroke-opacity=".5"/><circle class="live" cx="840" cy="48" r="4.5" fill="#34D399"/><text x="852" y="53" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#A7F3D0">auto-updating</text>
 <rect x="36.0" y="102" width="174.4" height="100" rx="14" fill="#FFFFFF" fill-opacity=".035" stroke="#FFFFFF" stroke-opacity=".07"/>
 <rect x="36.0" y="124" width="3" height="56" rx="1.5" fill="url(#accent)"/>
@@ -39,29 +39,29 @@
 <line x1="86" x2="578" y1="284.0" y2="284.0" stroke="#212B48" stroke-width="1"/>
 <text x="76" y="288.0" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0" style="font-variant-numeric:tabular-nums">40</text>
 <text x="87.0" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Dec</text>
-<path d="M142.7,378.0V339.3Q142.7,335.7 146.3,335.7H146.3Q150.0,335.7 150.0,339.3V378.0Z" fill="#4F8CFF"><title>Week of Jan 25, 2026: 18 contributions</title></path>
-<path d="M152.0,378.0V374.6Q152.0,370.9 155.6,370.9H155.6Q159.3,370.9 159.3,374.6V378.0Z" fill="#4F8CFF"><title>Week of Feb 1, 2026: 3 contributions</title></path>
-<text x="152.0" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Feb</text>
-<path d="M161.3,378.0V376.9Q161.3,373.3 164.9,373.3H164.9Q168.5,373.3 168.5,376.9V378.0Z" fill="#4F8CFF"><title>Week of Feb 8, 2026: 2 contributions</title></path>
-<path d="M179.8,378.0V376.9Q179.8,373.3 183.5,373.3H183.5Q187.1,373.3 187.1,376.9V378.0Z" fill="#4F8CFF"><title>Week of Feb 22, 2026: 2 contributions</title></path>
-<text x="189.1" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Mar</text>
-<text x="235.5" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Apr</text>
-<path d="M272.7,378.0V376.9Q272.7,373.3 276.3,373.3H276.3Q279.9,373.3 279.9,376.9V378.0Z" fill="#4F8CFF"><title>Week of May 3, 2026: 2 contributions</title></path>
-<text x="272.7" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">May</text>
-<path d="M319.1,378.0V378.0Q319.1,375.6 321.4,375.6H324.0Q326.4,375.6 326.4,378.0V378.0Z" fill="#4F8CFF"><title>Week of Jun 7, 2026: 1 contributions</title></path>
-<text x="319.1" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Jun</text>
-<text x="356.2" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Jul</text>
-<text x="393.3" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Aug</text>
-<path d="M411.9,378.0V360.5Q411.9,356.9 415.5,356.9H415.5Q419.2,356.9 419.2,360.5V378.0Z" fill="#4F8CFF"><title>Week of Aug 16, 2026: 9 contributions</title></path>
-<path d="M421.2,378.0V372.2Q421.2,368.6 424.8,368.6H424.8Q428.5,368.6 428.5,372.2V378.0Z" fill="#4F8CFF"><title>Week of Aug 23, 2026: 4 contributions</title></path>
-<text x="439.8" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Sep</text>
-<text x="476.9" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Oct</text>
-<text x="514.0" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Nov</text>
-<path d="M551.2,378.0V362.8Q551.2,359.2 554.8,359.2H554.8Q558.4,359.2 558.4,362.8V378.0Z" fill="#4F8CFF"><title>Week of Nov 29, 2026: 8 contributions</title></path>
-<path d="M560.4,378.0V313.5Q560.4,309.9 564.1,309.9H564.1Q567.7,309.9 567.7,313.5V378.0Z" fill="#4F8CFF"><title>Week of Dec 6, 2026: 29 contributions</title></path>
-<text x="560.4" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Dec</text>
-<path d="M569.7,378.0V294.7Q569.7,291.1 573.4,291.1H573.4Q577.0,291.1 577.0,294.7V378.0Z" fill="#4F8CFF"><title>Week of Dec 13, 2026: 37 contributions</title></path>
-<text x="573.4" y="284.1" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F1F4FF">37</text>
+<path d="M133.4,378.0V339.3Q133.4,335.7 137.1,335.7H137.1Q140.7,335.7 140.7,339.3V378.0Z" fill="#4F8CFF"><title>Week of Jan 25, 2026: 18 contributions</title></path>
+<path d="M142.7,378.0V374.6Q142.7,370.9 146.3,370.9H146.3Q150.0,370.9 150.0,374.6V378.0Z" fill="#4F8CFF"><title>Week of Feb 1, 2026: 3 contributions</title></path>
+<text x="142.7" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Feb</text>
+<path d="M152.0,378.0V376.9Q152.0,373.3 155.6,373.3H155.6Q159.3,373.3 159.3,376.9V378.0Z" fill="#4F8CFF"><title>Week of Feb 8, 2026: 2 contributions</title></path>
+<path d="M170.5,378.0V376.9Q170.5,373.3 174.2,373.3H174.2Q177.8,373.3 177.8,376.9V378.0Z" fill="#4F8CFF"><title>Week of Feb 22, 2026: 2 contributions</title></path>
+<text x="179.8" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Mar</text>
+<text x="226.2" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Apr</text>
+<path d="M263.4,378.0V376.9Q263.4,373.3 267.0,373.3H267.0Q270.7,373.3 270.7,376.9V378.0Z" fill="#4F8CFF"><title>Week of May 3, 2026: 2 contributions</title></path>
+<text x="263.4" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">May</text>
+<path d="M309.8,378.0V378.0Q309.8,375.6 312.1,375.6H314.7Q317.1,375.6 317.1,378.0V378.0Z" fill="#4F8CFF"><title>Week of Jun 7, 2026: 1 contributions</title></path>
+<text x="309.8" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Jun</text>
+<text x="346.9" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Jul</text>
+<text x="384.1" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Aug</text>
+<path d="M402.6,378.0V360.5Q402.6,356.9 406.3,356.9H406.3Q409.9,356.9 409.9,360.5V378.0Z" fill="#4F8CFF"><title>Week of Aug 16, 2026: 9 contributions</title></path>
+<path d="M411.9,378.0V372.2Q411.9,368.6 415.5,368.6H415.5Q419.2,368.6 419.2,372.2V378.0Z" fill="#4F8CFF"><title>Week of Aug 23, 2026: 4 contributions</title></path>
+<text x="430.5" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Sep</text>
+<text x="467.6" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Oct</text>
+<text x="504.7" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Nov</text>
+<path d="M541.9,378.0V362.8Q541.9,359.2 545.5,359.2H545.5Q549.2,359.2 549.2,362.8V378.0Z" fill="#4F8CFF"><title>Week of Nov 29, 2026: 8 contributions</title></path>
+<path d="M551.2,378.0V313.5Q551.2,309.9 554.8,309.9H554.8Q558.4,309.9 558.4,313.5V378.0Z" fill="#4F8CFF"><title>Week of Dec 6, 2026: 29 contributions</title></path>
+<text x="551.2" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Dec</text>
+<path d="M560.4,378.0V294.7Q560.4,291.1 564.1,291.1H564.1Q567.7,291.1 567.7,294.7V378.0Z" fill="#4F8CFF"><title>Week of Dec 13, 2026: 37 contributions</title></path>
+<text x="564.1" y="284.1" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F1F4FF">37</text>
 <rect x="612" y="226" width="352" height="186" rx="14" fill="#FFFFFF" fill-opacity=".03" stroke="#FFFFFF" stroke-opacity=".07"/>
 <text x="632" y="256" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="15" font-weight="600" fill="#F1F4FF">Languages<tspan font-weight="400" fill="#A3AECB"> · share across projects</tspan></text>
 <circle cx="638" cy="285.5" r="4.5" fill="#3572A5"/>
