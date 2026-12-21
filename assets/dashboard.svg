@@ -3,7 +3,7 @@
 <rect width="1000" height="440" rx="18" fill="url(#bg)"/>
 <style>.live{animation:pulse 2s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}</style>
 <text x="36" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="22" font-weight="700" fill="#F1F4FF">GitHub in numbers</text>
-<text x="36" y="78" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="13.5" fill="#A3AECB">Redrawn automatically by GitHub Actions · last update Dec 20, 2026</text>
+<text x="36" y="78" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="13.5" fill="#A3AECB">Redrawn automatically by GitHub Actions · last update Dec 21, 2026</text>
 <rect x="820" y="34" width="144" height="28" rx="14" fill="#34D399" fill-opacity=".12" stroke="#34D399" stroke-opacity=".5"/><circle class="live" cx="840" cy="48" r="4.5" fill="#34D399"/><text x="852" y="53" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#A7F3D0">auto-updating</text>
 <rect x="36.0" y="102" width="174.4" height="100" rx="14" fill="#FFFFFF" fill-opacity=".035" stroke="#FFFFFF" stroke-opacity=".07"/>
 <rect x="36.0" y="124" width="3" height="56" rx="1.5" fill="url(#accent)"/>
@@ -13,7 +13,7 @@
 <rect x="224.4" y="102" width="174.4" height="100" rx="14" fill="#FFFFFF" fill-opacity=".035" stroke="#FFFFFF" stroke-opacity=".07"/>
 <rect x="224.4" y="124" width="3" height="56" rx="1.5" fill="url(#accent)"/>
 <text x="244.4" y="130" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1" fill="#A3AECB">CURRENT STREAK</text>
-<text x="244.4" y="168" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="32" font-weight="700" fill="#F1F4FF">1<tspan font-size="15" font-weight="500" fill="#A3AECB"> day</tspan></text>
+<text x="244.4" y="168" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="32" font-weight="700" fill="#F1F4FF">0<tspan font-size="15" font-weight="500" fill="#A3AECB"> days</tspan></text>
 <text x="244.4" y="188" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="12.5" fill="#7F8BB0">consecutive active days</text>
 <rect x="412.8" y="102" width="174.4" height="100" rx="14" fill="#FFFFFF" fill-opacity=".035" stroke="#FFFFFF" stroke-opacity=".07"/>
 <rect x="412.8" y="124" width="3" height="56" rx="1.5" fill="url(#accent)"/>
