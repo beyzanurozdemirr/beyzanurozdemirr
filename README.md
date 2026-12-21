@@ -2,11 +2,7 @@
 
 <img src="assets/header.svg" width="100%" alt="Beyza Nur Özdemir · Computer Engineering Student · Machine Learning & Data Engineering">
 
-<a href="https://github.com/beyzanurozdemirr"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=7AA2FF&center=true&vCenter=true&width=640&lines=Turning+raw+data+into+real-world+impact;Machine+Learning+%C2%B7+Data+Engineering+%C2%B7+Computer+Vision;Curious+about+aerospace+%26+defense+tech;Drawing+%26+volleyball+when+I%27m+offline" alt="Typing SVG"></a>
-
 <a href="mailto:beyzanurozdemir2100@gmail.com"><img src="https://img.shields.io/badge/Email-beyzanurozdemir2100%40gmail.com-4F8CFF?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-<img src="https://img.shields.io/badge/Based%20in-T%C3%BCrkiye-22D3EE?style=flat-square" alt="Based in Türkiye">
-<img src="https://komarev.com/ghpvc/?username=beyzanurozdemirr&label=Profile%20views&color=8B5CF6&style=flat-square" alt="Profile views">
 
 </div>
 
@@ -14,26 +10,9 @@
 
 I'm a computer engineering student who enjoys the whole life of data: from messy raw tables to models and reports people can actually use. My main focus is **machine learning**, **data engineering** and **computer vision**, and I'm also into **embedded systems**, **prototyping** and **aerospace & defense tech**.
 
-```python
-class BeyzaNurOzdemir:
-    def __init__(self):
-        self.role      = "Computer Engineering Student"
-        self.location  = "Türkiye 🇹🇷"
-        self.focus     = ["Machine Learning", "Data Engineering", "Computer Vision"]
-        self.also_into = ["Embedded Systems", "Prototyping", "Aerospace & Defense Tech"]
-        self.tools     = ["Python", "SQL", "KNIME", "TensorFlow"]
-        self.hobbies   = ["Drawing 🎨", "Volleyball 🏐"]
-        self.mindset   = "Analytical, curious, always building"
-
-    def mission(self):
-        return "Bridge the gap between theoretical research and real-world impact."
-```
-
 ## 🔄 How I Work
 
 <img src="assets/pipeline.svg" width="100%" alt="My data pipeline: raw data → ETL (SQL, Pandas) → analysis and visualization → ML / DL model → insight and decision">
-
-I like owning the whole flow: cleaning and shaping the data, testing the accuracy and performance of my queries and scripts, and then turning the result into something people can read and use.
 
 ## 🧪 What I've Built
 
@@ -77,8 +56,6 @@ A **turbojet engine monitoring interface**, microcontroller prototypes, testing 
 </table>
 
 ## 🚀 Latest Projects
-
-<sub>🔄 This section updates itself: whatever I've worked on most recently shows up here automatically.</sub>
 
 <!-- PROJECTS:START -->
 <p align="center">
@@ -142,23 +119,3 @@ A **turbojet engine monitoring interface**, microcontroller prototypes, testing 
 </td>
 </tr>
 </table>
-
-## 🐍 Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beyzanurozdemirr/beyzanurozdemirr/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/beyzanurozdemirr/beyzanurozdemirr/output/snake-light.svg">
-  <img alt="Contribution snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/beyzanurozdemirr/beyzanurozdemirr/output/snake-dark.svg">
-</picture>
-
-<div align="center">
-
-### 💬 Let's Connect
-
-Always happy to talk about data, machine learning projects and internships.
-
-<a href="mailto:beyzanurozdemir2100@gmail.com"><img src="https://img.shields.io/badge/Say%20hi-beyzanurozdemir2100%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
-
-<img src="assets/footer.svg" width="100%" alt="Always learning, always building">
-
-</div>
