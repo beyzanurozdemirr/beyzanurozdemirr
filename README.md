@@ -79,7 +79,7 @@ A **turbojet engine monitoring interface**, microcontroller prototypes, testing 
 #### ⚡ Recent Activity
 
 <!-- ACTIVITY:START -->
-- 🎉 Started a new project: **[telco-customer-churn](https://github.com/beyzanurozdemirr/telco-customer-churn)** with 5 commits <sub>· Dec 14</sub>
+- 🎉 Started a new project: **[telco-customer-churn](https://github.com/beyzanurozdemirr/telco-customer-churn)** with 5 commits <sub>· Dec 14 – 24</sub>
 - 🚀 Pushed 5 commits to **[music-app](https://github.com/beyzanurozdemirr/music-app)** <sub>· Aug 20 – 28</sub>
 - 🚀 Pushed 3 commits to **[otonom\_atik\_ayristirma](https://github.com/beyzanurozdemirr/otonom_atik_ayristirma)** <sub>· Jan 30 – Feb 5</sub>
 - 🚀 **[otonom\_atik\_ayristirma](https://github.com/beyzanurozdemirr/otonom_atik_ayristirma)** — [öğrenme motorunu calistirma](https://github.com/beyzanurozdemirr/otonom_atik_ayristirma/commit/ca483b8be5e5b9077785a176e802eca271fd3c7c) <sub>· Feb 1</sub>
