@@ -2,120 +2,60 @@
 
 <img src="assets/header.svg" width="100%" alt="Beyza Nur Özdemir · Computer Engineering Student · Machine Learning & Data Engineering">
 
+<a href="https://portfolyositem.vercel.app"><img src="https://img.shields.io/badge/Portfolio-portfolyositem.vercel.app-7C5CFF?style=flat-square" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/beyza-nur-%C3%B6zdemir-830752319/"><img src="https://img.shields.io/badge/LinkedIn-Beyza%20Nur%20%C3%96zdemir-0A66C2?style=flat-square" alt="LinkedIn"></a>
 <a href="mailto:beyzanurozdemir2100@gmail.com"><img src="https://img.shields.io/badge/Email-beyzanurozdemir2100%40gmail.com-4F8CFF?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 
 </div>
 
-## 👩‍💻 About Me
+## About Me
 
-I'm a computer engineering student who enjoys the whole life of data: from messy raw tables to models and reports people can actually use. My main focus is **machine learning**, **data engineering** and **computer vision**, and I'm also into **embedded systems**, **prototyping** and **aerospace & defense tech**.
+I'm a Computer Engineering student at Balıkesir University, focused on **machine learning** and **data engineering**. I like taking a problem from raw data to something people can use: a photo classifier with a web interface, a churn analysis with leakage checks, or an application review system for my department.
 
-## 🔄 How I Work
+I've interned in data science and machine learning at Lotus AI and in design and engineering at Kesif R&D.
 
-<img src="assets/pipeline.svg" width="100%" alt="My data pipeline: raw data → ETL (SQL, Pandas) → analysis and visualization → ML / DL model → insight and decision">
+## Experience
 
-## 🧪 What I've Built
+| Role | Company | Year |
+|---|---|---|
+| **Data Science & Machine Learning Intern** | Lotus AI · Remote | 2026 |
+| **Design & Engineering Summer Intern** | Kesif R&D · Bursa | 2025 |
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🤖 Machine Learning
-5 core projects covering **classification, regression, clustering, association rules** and **anomaly detection**.
-
-`Python` `KNIME`
-
-</td>
-<td width="50%" valign="top">
-
-#### 🔄 Data Engineering
-ETL workflows for **100 different scenarios**, comparing **SQL vs. Python** for accuracy and speed.
-
-`SQL` `Pandas`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 📊 Data Visualization
-Turned raw datasets into **analytical, graphical reports**.
-
-`Python` `KNIME`
-
-</td>
-<td width="50%" valign="top">
-
-#### 🛩️ Embedded & R&D
-A **turbojet engine monitoring interface**, microcontroller prototypes, testing & validation.
-
-`Python` `PyQt / Tkinter`
-
-</td>
-</tr>
-</table>
-
-## 🚀 Latest Projects
+## Featured Projects
 
 <!-- PROJECTS:START -->
 <p align="center">
-  <a href="https://github.com/beyzanurozdemirr/geofark"><img src="assets/projects/card-1.svg" width="49%" alt="geofark - project"></a>
-  <a href="https://github.com/beyzanurozdemirr/music-app"><img src="assets/projects/card-2.svg" width="49%" alt="music-app - Django REST Framework backend&#x27;i ve React arayüzü olan bir müzik dinleme uygulaması."></a>
-  <a href="https://github.com/beyzanurozdemirr/telco-customer-churn"><img src="assets/projects/card-3.svg" width="49%" alt="telco-customer-churn - Bir Veri Kümesi, Üç Problem: Sınıflandırma, Regresyon ve Kümeleme"></a>
-  <a href="https://github.com/beyzanurozdemirr/portfolyositem"><img src="assets/projects/card-4.svg" width="49%" alt="portfolyositem - Ana sayfadaki teknoloji ağı, projects.js içindeki graph alanlarından kendiliğinden çizilir."></a>
-  <a href="https://github.com/beyzanurozdemirr/Yemek_Siparis_Sistemi"><img src="assets/projects/card-5.svg" width="49%" alt="Yemek_Siparis_Sistemi - project"></a>
-  <a href="https://github.com/beyzanurozdemirr/otonom_atik_ayristirma"><img src="assets/projects/card-6.svg" width="49%" alt="otonom_atik_ayristirma - Kaggle veri seti ve MobileNetV2 (Transfer Learning) ile geliştirilen bu derin öğrenme projesi, atıkları kategorilerine göre sınıflandırır. Data Augmentation ve Fine-tuning ile optimize edilen model, kullanıcıların fotoğraf yükleyip anlık sonuç alabildiği interaktif bir Gradio/Flask arayüzüne sahiptir."></a>
+  <a href="https://github.com/beyzanurozdemirr/otonom_atik_ayristirma"><img src="assets/projects/card-1.svg" width="49%" alt="otonom_atik_ayristirma - Sorts waste photos into six classes with MobileNetV2 and a Gradio interface"></a>
+  <a href="https://github.com/beyzanurozdemirr/telco-customer-churn"><img src="assets/projects/card-2.svg" width="49%" alt="telco-customer-churn - One telecom dataset, three ML problems: classification, regression and clustering"></a>
+  <a href="https://github.com/beyzanurozdemirr/music-app"><img src="assets/projects/card-3.svg" width="49%" alt="music-app - Aurary: music streaming app with a Django REST Framework API and a React interface"></a>
+  <a href="https://github.com/beyzanurozdemirr/portfolyositem"><img src="assets/projects/card-4.svg" width="49%" alt="portfolyositem - My portfolio site, built with React and Framer Motion"></a>
 </p>
 <!-- PROJECTS:END -->
 
-## 🧰 Tech Stack
+- **[Waste classification](https://github.com/beyzanurozdemirr/otonom_atik_ayristirma):** sorts photos into six waste classes with MobileNetV2; 77.7% validation accuracy, with a Gradio interface.
+- **[Telco customer churn](https://github.com/beyzanurozdemirr/telco-customer-churn):** classification, regression and clustering on 7,043 customers, each supervised model compared with a baseline.
+- **[Aurary](https://github.com/beyzanurozdemirr/music-app):** music streaming app with a Django REST Framework API, JWT login and a React interface.
 
-<img src="assets/stack.svg" width="100%" alt="Tech stack: Python, SQL, C#, MATLAB, HTML5, CSS, React, TensorFlow, Pandas, NumPy, KNIME, Cisco Packet Tracer, Wireshark, Git, GitHub">
+### Private code, shown on my portfolio
 
-## 📊 Live Dashboard
+These have screenshots and details on [my portfolio](https://portfolyositem.vercel.app/#projects) (in Turkish).
 
-<img src="assets/dashboard.svg" width="100%" alt="GitHub statistics: contributions, streaks, projects, stars and languages">
+- **Machine failure classification:** compares all 511 combinations of nine inputs across 10 algorithms to find which sensors matter. `scikit-learn` `XGBoost` `SHAP`
+- **Internship management system:** runs my department's internship process; AI pre-checks each form and the committee makes the final decision. `Django` `PostgreSQL` `Docker`
+- **BAÜN Game Jam platform:** applications, teams, game uploads and weighted jury scoring. `Next.js` `TypeScript` `Prisma`
 
-#### ⚡ Recent Activity
+### Other work, no public code
 
-<!-- ACTIVITY:START -->
-- 🎉 Started a new project: **[geofark](https://github.com/beyzanurozdemirr/geofark)** <sub>· Dec 27</sub>
-- ✨ **[music-app](https://github.com/beyzanurozdemirr/music-app)** — [Yüklenen medya dosyalarını .gitignore'a ekle](https://github.com/beyzanurozdemirr/music-app/commit/38ca6a9936172dc1822af1effcb2d7891c402b77) <sub>· Dec 27</sub>
-- 📝 **[music-app](https://github.com/beyzanurozdemirr/music-app)** — [Kurulum adımları ve API uçlarıyla README ekle](https://github.com/beyzanurozdemirr/music-app/commit/95f5698299e7a3fe937ce13dcb34716338806653) <sub>· Dec 27</sub>
-- 🚀 Pushed 3 commits to **[music-app](https://github.com/beyzanurozdemirr/music-app)** <sub>· Dec 27</sub>
-- 🎉 Started a new project: **[telco-customer-churn](https://github.com/beyzanurozdemirr/telco-customer-churn)** with 5 commits <sub>· Dec 14 – 24</sub>
-- 🚀 Pushed 3 commits to **[otonom\_atik\_ayristirma](https://github.com/beyzanurozdemirr/otonom_atik_ayristirma)** <sub>· Jan 30 – Feb 5</sub>
-<!-- ACTIVITY:END -->
+- ETL workflows for 100 scenarios, comparing SQL and Python for accuracy and speed
+- A turbojet engine monitoring interface and microcontroller prototypes
 
-## 🧭 Experience & Learning
+## Tech Stack
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img src="assets/stack.svg" width="100%" alt="Tech stack: Python, scikit-learn, TensorFlow, Pandas, NumPy, KNIME, SQL, Django, PostgreSQL, React, JavaScript, C#, Git, MATLAB, Cisco Packet Tracer, Wireshark">
 
-#### 🚀 Experience
+## Courses
 
-🤖 **Data Science & Machine Learning Intern**<br>
-<sub>Lotus AI · Remote · 2026</sub>
-
-🛩️ **Design & Engineering Summer Intern**<br>
-<sub>Kesif R&D · Bursa · 2025</sub>
-
-</td>
-<td width="50%" valign="top">
-
-#### 🎓 Learning Path
-
-📘 **Python and TensorFlow for Data Science**<br>
-<sub>BTK Academy</sub>
-
-🧠 **Machine Learning with Python**
-
-🔄 **End-to-End Data Science with KNIME**
-
-🌐 **CCNA: Introduction to Networks**<br>
-<sub>Cisco Networking Academy</sub>
-
-</td>
-</tr>
-</table>
+- **Python and TensorFlow for Data Science**, BTK Academy
+- **CCNA: Introduction to Networks**, Cisco Networking Academy
+- **Machine Learning with Python**
+- **End-to-End Data Science with KNIME**

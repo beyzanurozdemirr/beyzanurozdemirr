@@ -4,11 +4,12 @@ Keeps the profile README alive.
 
 Runs inside GitHub Actions (.github/workflows/update-profile.yml) and:
   * collects public data about the profile owner from the GitHub API,
-  * redraws  assets/dashboard.svg         (contributions, streaks, languages),
-  * redraws  assets/projects/card-N.svg   (most recently worked-on repositories),
-  * rewrites the README parts between the  <!-- PROJECTS:START/END -->  and
-    <!-- ACTIVITY:START/END -->  markers. Everything else in the README is left
-    untouched, so the file can still be edited by hand.
+  * redraws  assets/projects/card-N.svg   (the repositories in FEATURED_REPOS),
+  * rewrites the README part between the  <!-- PROJECTS:START/END -->  markers.
+    Everything else in the README is left untouched, so it can be edited by hand.
+
+Set SHOW_STATS = True to also redraw assets/dashboard.svg and the
+<!-- ACTIVITY:START/END --> section (the README then needs both of them back).
 
 Only the Python standard library is used, so no install step is needed.
 
@@ -30,7 +31,16 @@ import urllib.request
 USER = os.environ.get("PROFILE_USER") or os.environ.get("GITHUB_REPOSITORY_OWNER") or "beyzanurozdemirr"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
-MAX_PROJECTS = 6          # cards shown under "Latest Projects"
+# Cards shown under "Featured Projects", in this order, with the text on each card.
+# Leave it empty ({}) to show the MAX_PROJECTS most recently pushed repositories.
+FEATURED_REPOS = {
+    "otonom_atik_ayristirma": "Sorts waste photos into six classes with MobileNetV2 and a Gradio interface",
+    "telco-customer-churn": "One telecom dataset, three ML problems: classification, regression and clustering",
+    "music-app": "Aurary: music streaming app with a Django REST Framework API and a React interface",
+    "portfolyositem": "My portfolio site, built with React and Framer Motion",
+}
+SHOW_STATS = False        # dashboard and "Recent Activity"
+MAX_PROJECTS = 6          # only used when FEATURED_REPOS is empty
 MAX_ACTIVITY = 6          # lines shown under "Recent Activity"
 ACTIVITY_REPOS = 8        # how many recently pushed repos are checked for commits
 MAX_LANGUAGES = 5         # rows in the dashboard language panel
@@ -183,13 +193,14 @@ def collect():
     data = {"repos": rest(f"/users/{USER}/repos?per_page=100&type=owner&sort=pushed", paginate=True)}
     data["languages"] = {}
     for r in data["repos"]:
-        if is_shown(r):
+        if SHOW_STATS and is_shown(r):
             try:
                 data["languages"][r["name"]] = rest(r["languages_url"])
             except urllib.error.URLError as e:
                 print(f"! languages for {r['name']} failed: {e}", file=sys.stderr)
+    data["calendar"] = None
     try:
-        cal = graphql(CAL_QUERY, {"login": USER})["user"]["contributionsCollection"]["contributionCalendar"]
+        cal = graphql(CAL_QUERY, {"login": USER})["user"]["contributionsCollection"]["contributionCalendar"] if SHOW_STATS else None
         data["calendar"] = cal
     except Exception as e:  # dashboard still renders, just without the calendar part
         print(f"! contribution calendar unavailable: {e}", file=sys.stderr)
@@ -197,7 +208,7 @@ def collect():
     recent = sorted((r for r in data["repos"] if is_shown(r)), key=lambda r: r.get("pushed_at") or "", reverse=True)
     # cards need a description: when a repo has none, its README's first paragraph is used
     data["readmes"] = {}
-    for r in recent[:MAX_PROJECTS]:
+    for r in pick_projects(data["repos"]):
         if (r.get("description") or "").strip():
             continue
         try:
@@ -207,7 +218,7 @@ def collect():
             print(f"  (no README for {r['name']}: {e})", file=sys.stderr)
     # recent activity is built from real commits, so every line says what changed
     data["commits"] = {}
-    for r in recent[:ACTIVITY_REPOS]:
+    for r in recent[:ACTIVITY_REPOS] if SHOW_STATS else []:
         try:
             data["commits"][r["name"]] = rest(f"/repos/{full_name(r)}/commits?per_page=5&author={USER}")
         except urllib.error.URLError as e:          # e.g. 409 for an empty repository
@@ -268,6 +279,18 @@ def is_shown(repo):
     if repo.get("archived") or repo.get("private"):
         return False
     return True
+
+
+def pick_projects(repos):
+    """Repositories that get a card: the featured ones, or the latest ones."""
+    shown = sorted((r for r in repos if is_shown(r)), key=lambda r: r.get("pushed_at") or "", reverse=True)
+    if not FEATURED_REPOS:
+        return shown[:MAX_PROJECTS]
+    by_name = {r["name"].lower(): r for r in shown}
+    for name in FEATURED_REPOS:
+        if name.lower() not in by_name:
+            print(f"! featured repository {name} not found, skipped", file=sys.stderr)
+    return [by_name[n.lower()] for n in FEATURED_REPOS if n.lower() in by_name]
 
 
 # ---------------------------------------------------------------- metrics ---
@@ -448,7 +471,7 @@ def draw_dashboard(m, langs, n_projects, stars, today):
 
 
 def summary(repo):
-    return (repo.get("description") or "").strip() or repo.get("_readme_summary", "")
+    return FEATURED_REPOS.get(repo["name"]) or (repo.get("description") or "").strip() or repo.get("_readme_summary", "")
 
 
 def draw_card(repo):
@@ -472,9 +495,10 @@ def draw_card(repo):
         p.append(f'<circle cx="{x + 6}" cy="{y - 4.5}" r="6" fill="{LANG_COLORS.get(lang, "#8B98B8")}"/>')
         p.append(f'<text x="{x + 18}" y="{y}" font-family="{SANS}" font-size="12.5" fill="{INK_2}">{esc(lang)}</text>')
         x += 18 + text_width(lang, 12.5) + 16
-    p.append(f'<g transform="translate({x:.1f},{y - 12}) scale(.85)"><path d="{OCT_STAR}" fill="{INK_2}"/></g>')
-    p.append(f'<text x="{x + 18:.1f}" y="{y}" font-family="{SANS}" font-size="12.5" fill="{INK_2}">{repo.get("stargazers_count", 0)}</text>')
-    x += 18 + text_width(str(repo.get("stargazers_count", 0)), 12.5) + 14
+    if repo.get("stargazers_count"):
+        p.append(f'<g transform="translate({x:.1f},{y - 12}) scale(.85)"><path d="{OCT_STAR}" fill="{INK_2}"/></g>')
+        p.append(f'<text x="{x + 18:.1f}" y="{y}" font-family="{SANS}" font-size="12.5" fill="{INK_2}">{repo.get("stargazers_count", 0)}</text>')
+        x += 18 + text_width(str(repo.get("stargazers_count", 0)), 12.5) + 14
     if repo.get("forks_count"):
         p.append(f'<g transform="translate({x:.1f},{y - 12}) scale(.85)"><path d="{OCT_FORK}" fill="{INK_2}"/></g>')
         p.append(f'<text x="{x + 18:.1f}" y="{y}" font-family="{SANS}" font-size="12.5" fill="{INK_2}">{repo["forks_count"]}</text>')
@@ -627,7 +651,7 @@ def main(argv):
 
     shown = [r for r in data["repos"] if is_shown(r)]
     shown.sort(key=lambda r: r.get("pushed_at") or "", reverse=True)
-    latest = shown[:MAX_PROJECTS]
+    latest = pick_projects(data["repos"])
     for r in latest:
         if not (r.get("description") or "").strip() and r["name"] in (data.get("readmes") or {}):
             r["_readme_summary"] = readme_excerpt(data["readmes"][r["name"]])
@@ -635,8 +659,9 @@ def main(argv):
     langs = language_shares({k: v for k, v in data["languages"].items() if any(r["name"] == k for r in shown)})
     m = calendar_metrics(data.get("calendar"))
 
-    print(f"{USER}: {len(shown)} projects, {stars} stars, calendar={'yes' if m else 'no'}")
-    write_if_changed(ASSETS / "dashboard.svg", draw_dashboard(m, langs, len(shown), stars, today))
+    print(f"{USER}: {len(shown)} projects, {len(latest)} cards")
+    if SHOW_STATS:
+        write_if_changed(ASSETS / "dashboard.svg", draw_dashboard(m, langs, len(shown), stars, today))
     for i, r in enumerate(latest, 1):
         write_if_changed(CARDS / f"card-{i}.svg", draw_card(r))
     for old in CARDS.glob("card-*.svg"):
@@ -646,7 +671,8 @@ def main(argv):
 
     text = README.read_text(encoding="utf-8")
     new = replace_section(text, "PROJECTS", projects_markdown(latest))
-    new = replace_section(new, "ACTIVITY", activity_markdown(data.get("commits") or {}, shown, today))
+    if SHOW_STATS:
+        new = replace_section(new, "ACTIVITY", activity_markdown(data.get("commits") or {}, shown, today))
     write_if_changed(README, new)
 
 

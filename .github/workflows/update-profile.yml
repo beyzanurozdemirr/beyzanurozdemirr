@@ -1,8 +1,8 @@
 # Keeps the profile README up to date on its own.
 #
-#  * Every 30 minutes (and whenever you press "Run workflow" in the Actions tab)
-#    it reads your public repositories and redraws the "Latest Projects" cards,
-#    the dashboard and the "Recent Activity" list.
+#  * Once a day (and whenever you press "Run workflow" in the Actions tab)
+#    it redraws the "Featured Projects" cards. Choose which repositories are
+#    shown with FEATURED_REPOS in scripts/update_profile.py.
 #
 # Nothing needs to be configured: the built-in GITHUB_TOKEN is enough.
 
@@ -10,7 +10,7 @@ name: Update profile
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "17 5 * * *"
   workflow_dispatch:
   push:
     paths:
@@ -26,7 +26,7 @@ concurrency:
 
 jobs:
   readme:
-    name: Projects, dashboard & activity
+    name: Featured projects
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -45,6 +45,6 @@ jobs:
             echo "Everything is already up to date."
             exit 0
           fi
-          git commit -m "🤖 Refresh latest projects & stats"
+          git commit -m "🤖 Refresh featured projects"
           git pull --rebase --quiet
           git push
