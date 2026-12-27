@@ -59,12 +59,12 @@ A **turbojet engine monitoring interface**, microcontroller prototypes, testing 
 
 <!-- PROJECTS:START -->
 <p align="center">
-  <a href="https://github.com/beyzanurozdemirr/telco-customer-churn"><img src="assets/projects/card-1.svg" width="49%" alt="telco-customer-churn - Bir Veri Kümesi, Üç Problem: Sınıflandırma, Regresyon ve Kümeleme"></a>
-  <a href="https://github.com/beyzanurozdemirr/music-app"><img src="assets/projects/card-2.svg" width="49%" alt="music-app - project"></a>
-  <a href="https://github.com/beyzanurozdemirr/otonom_atik_ayristirma"><img src="assets/projects/card-3.svg" width="49%" alt="otonom_atik_ayristirma - Kaggle veri seti ve MobileNetV2 (Transfer Learning) ile geliştirilen bu derin öğrenme projesi, atıkları kategorilerine göre sınıflandırır. Data Augmentation ve Fine-tuning ile optimize edilen model, kullanıcıların fotoğraf yükleyip anlık sonuç alabildiği interaktif bir Gradio/Flask arayüzüne sahiptir."></a>
-  <a href="https://github.com/beyzanurozdemirr/arayuz_tasarim"><img src="assets/projects/card-4.svg" width="49%" alt="arayuz_tasarim - project"></a>
-  <a href="https://github.com/beyzanurozdemirr/kim_milyoner_olmak_ister"><img src="assets/projects/card-5.svg" width="49%" alt="kim_milyoner_olmak_ister - Kullanıcı giriş sistemi, joker hakları ve zaman sınırlı cevaplama özelliklerine sahip bilgi yarışması oyunu."></a>
-  <a href="https://github.com/beyzanurozdemirr/portfolyositem"><img src="assets/projects/card-6.svg" width="49%" alt="portfolyositem - project"></a>
+  <a href="https://github.com/beyzanurozdemirr/geofark"><img src="assets/projects/card-1.svg" width="49%" alt="geofark - project"></a>
+  <a href="https://github.com/beyzanurozdemirr/music-app"><img src="assets/projects/card-2.svg" width="49%" alt="music-app - Django REST Framework backend&#x27;i ve React arayüzü olan bir müzik dinleme uygulaması."></a>
+  <a href="https://github.com/beyzanurozdemirr/telco-customer-churn"><img src="assets/projects/card-3.svg" width="49%" alt="telco-customer-churn - Bir Veri Kümesi, Üç Problem: Sınıflandırma, Regresyon ve Kümeleme"></a>
+  <a href="https://github.com/beyzanurozdemirr/portfolyositem"><img src="assets/projects/card-4.svg" width="49%" alt="portfolyositem - Ana sayfadaki teknoloji ağı, projects.js içindeki graph alanlarından kendiliğinden çizilir."></a>
+  <a href="https://github.com/beyzanurozdemirr/Yemek_Siparis_Sistemi"><img src="assets/projects/card-5.svg" width="49%" alt="Yemek_Siparis_Sistemi - project"></a>
+  <a href="https://github.com/beyzanurozdemirr/otonom_atik_ayristirma"><img src="assets/projects/card-6.svg" width="49%" alt="otonom_atik_ayristirma - Kaggle veri seti ve MobileNetV2 (Transfer Learning) ile geliştirilen bu derin öğrenme projesi, atıkları kategorilerine göre sınıflandırır. Data Augmentation ve Fine-tuning ile optimize edilen model, kullanıcıların fotoğraf yükleyip anlık sonuç alabildiği interaktif bir Gradio/Flask arayüzüne sahiptir."></a>
 </p>
 <!-- PROJECTS:END -->
 
@@ -79,12 +79,12 @@ A **turbojet engine monitoring interface**, microcontroller prototypes, testing 
 #### ⚡ Recent Activity
 
 <!-- ACTIVITY:START -->
+- 🎉 Started a new project: **[geofark](https://github.com/beyzanurozdemirr/geofark)** <sub>· Dec 27</sub>
+- ✨ **[music-app](https://github.com/beyzanurozdemirr/music-app)** — [Yüklenen medya dosyalarını .gitignore'a ekle](https://github.com/beyzanurozdemirr/music-app/commit/38ca6a9936172dc1822af1effcb2d7891c402b77) <sub>· Dec 27</sub>
+- 📝 **[music-app](https://github.com/beyzanurozdemirr/music-app)** — [Kurulum adımları ve API uçlarıyla README ekle](https://github.com/beyzanurozdemirr/music-app/commit/95f5698299e7a3fe937ce13dcb34716338806653) <sub>· Dec 27</sub>
+- 🚀 Pushed 3 commits to **[music-app](https://github.com/beyzanurozdemirr/music-app)** <sub>· Dec 27</sub>
 - 🎉 Started a new project: **[telco-customer-churn](https://github.com/beyzanurozdemirr/telco-customer-churn)** with 5 commits <sub>· Dec 14 – 24</sub>
-- 🚀 Pushed 5 commits to **[music-app](https://github.com/beyzanurozdemirr/music-app)** <sub>· Aug 20 – 28</sub>
 - 🚀 Pushed 3 commits to **[otonom\_atik\_ayristirma](https://github.com/beyzanurozdemirr/otonom_atik_ayristirma)** <sub>· Jan 30 – Feb 5</sub>
-- 🚀 **[otonom\_atik\_ayristirma](https://github.com/beyzanurozdemirr/otonom_atik_ayristirma)** — [öğrenme motorunu calistirma](https://github.com/beyzanurozdemirr/otonom_atik_ayristirma/commit/ca483b8be5e5b9077785a176e802eca271fd3c7c) <sub>· Feb 1</sub>
-- 🚀 **[otonom\_atik\_ayristirma](https://github.com/beyzanurozdemirr/otonom_atik_ayristirma)** — [trsnsfer learning](https://github.com/beyzanurozdemirr/otonom_atik_ayristirma/commit/c4a83ab9905794443bcc4a360d8efd3fc2cf565b) <sub>· Jan 30</sub>
-- 🚀 Pushed 1 commit to **[arayuz\_tasarim](https://github.com/beyzanurozdemirr/arayuz_tasarim)** <sub>· Aug 18, 2025</sub>
 <!-- ACTIVITY:END -->
 
 ## 🧭 Experience & Learning

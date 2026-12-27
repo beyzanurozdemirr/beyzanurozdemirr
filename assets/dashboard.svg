@@ -8,12 +8,12 @@
 <rect x="36.0" y="102" width="174.4" height="100" rx="14" fill="#FFFFFF" fill-opacity=".035" stroke="#FFFFFF" stroke-opacity=".07"/>
 <rect x="36.0" y="124" width="3" height="56" rx="1.5" fill="url(#accent)"/>
 <text x="56.0" y="130" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1" fill="#A3AECB">CONTRIBUTIONS</text>
-<text x="56.0" y="168" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="32" font-weight="700" fill="#F1F4FF">128<tspan font-size="15" font-weight="500" fill="#A3AECB"></tspan></text>
+<text x="56.0" y="168" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="32" font-weight="700" fill="#F1F4FF">161<tspan font-size="15" font-weight="500" fill="#A3AECB"></tspan></text>
 <text x="56.0" y="188" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="12.5" fill="#7F8BB0">in the last 12 months</text>
 <rect x="224.4" y="102" width="174.4" height="100" rx="14" fill="#FFFFFF" fill-opacity=".035" stroke="#FFFFFF" stroke-opacity=".07"/>
 <rect x="224.4" y="124" width="3" height="56" rx="1.5" fill="url(#accent)"/>
 <text x="244.4" y="130" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1" fill="#A3AECB">CURRENT STREAK</text>
-<text x="244.4" y="168" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="32" font-weight="700" fill="#F1F4FF">0<tspan font-size="15" font-weight="500" fill="#A3AECB"> days</tspan></text>
+<text x="244.4" y="168" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="32" font-weight="700" fill="#F1F4FF">1<tspan font-size="15" font-weight="500" fill="#A3AECB"> day</tspan></text>
 <text x="244.4" y="188" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="12.5" fill="#7F8BB0">consecutive active days</text>
 <rect x="412.8" y="102" width="174.4" height="100" rx="14" fill="#FFFFFF" fill-opacity=".035" stroke="#FFFFFF" stroke-opacity=".07"/>
 <rect x="412.8" y="124" width="3" height="56" rx="1.5" fill="url(#accent)"/>
@@ -23,7 +23,7 @@
 <rect x="601.2" y="102" width="174.4" height="100" rx="14" fill="#FFFFFF" fill-opacity=".035" stroke="#FFFFFF" stroke-opacity=".07"/>
 <rect x="601.2" y="124" width="3" height="56" rx="1.5" fill="url(#accent)"/>
 <text x="621.2" y="130" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1" fill="#A3AECB">PROJECTS</text>
-<text x="621.2" y="168" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="32" font-weight="700" fill="#F1F4FF">11<tspan font-size="15" font-weight="500" fill="#A3AECB"></tspan></text>
+<text x="621.2" y="168" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="32" font-weight="700" fill="#F1F4FF">12<tspan font-size="15" font-weight="500" fill="#A3AECB"></tspan></text>
 <text x="621.2" y="188" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="12.5" fill="#7F8BB0">public repositories</text>
 <rect x="789.6" y="102" width="174.4" height="100" rx="14" fill="#FFFFFF" fill-opacity=".035" stroke="#FFFFFF" stroke-opacity=".07"/>
 <rect x="789.6" y="124" width="3" height="56" rx="1.5" fill="url(#accent)"/>
@@ -35,46 +35,47 @@
 <line x1="86" x2="578" y1="378.0" y2="378.0" stroke="#3A4668" stroke-width="1"/>
 <text x="76" y="382.0" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0" style="font-variant-numeric:tabular-nums">0</text>
 <line x1="86" x2="578" y1="331.0" y2="331.0" stroke="#212B48" stroke-width="1"/>
-<text x="76" y="335.0" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0" style="font-variant-numeric:tabular-nums">20</text>
+<text x="76" y="335.0" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0" style="font-variant-numeric:tabular-nums">25</text>
 <line x1="86" x2="578" y1="284.0" y2="284.0" stroke="#212B48" stroke-width="1"/>
-<text x="76" y="288.0" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0" style="font-variant-numeric:tabular-nums">40</text>
+<text x="76" y="288.0" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0" style="font-variant-numeric:tabular-nums">50</text>
 <text x="87.0" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Dec</text>
-<path d="M124.1,378.0V339.3Q124.1,335.7 127.8,335.7H127.8Q131.4,335.7 131.4,339.3V378.0Z" fill="#4F8CFF"><title>Week of Jan 25, 2026: 18 contributions</title></path>
-<path d="M133.4,378.0V374.6Q133.4,370.9 137.1,370.9H137.1Q140.7,370.9 140.7,374.6V378.0Z" fill="#4F8CFF"><title>Week of Feb 1, 2026: 3 contributions</title></path>
+<path d="M124.1,378.0V347.8Q124.1,344.2 127.8,344.2H127.8Q131.4,344.2 131.4,347.8V378.0Z" fill="#4F8CFF"><title>Week of Jan 25, 2026: 18 contributions</title></path>
+<path d="M133.4,378.0V376.0Q133.4,372.4 137.1,372.4H137.1Q140.7,372.4 140.7,376.0V378.0Z" fill="#4F8CFF"><title>Week of Feb 1, 2026: 3 contributions</title></path>
 <text x="133.4" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Feb</text>
-<path d="M142.7,378.0V376.9Q142.7,373.3 146.3,373.3H146.3Q150.0,373.3 150.0,376.9V378.0Z" fill="#4F8CFF"><title>Week of Feb 8, 2026: 2 contributions</title></path>
-<path d="M161.3,378.0V376.9Q161.3,373.3 164.9,373.3H164.9Q168.5,373.3 168.5,376.9V378.0Z" fill="#4F8CFF"><title>Week of Feb 22, 2026: 2 contributions</title></path>
+<path d="M142.7,378.0V377.9Q142.7,374.2 146.3,374.2H146.3Q150.0,374.2 150.0,377.9V378.0Z" fill="#4F8CFF"><title>Week of Feb 8, 2026: 2 contributions</title></path>
+<path d="M161.3,378.0V377.9Q161.3,374.2 164.9,374.2H164.9Q168.5,374.2 168.5,377.9V378.0Z" fill="#4F8CFF"><title>Week of Feb 22, 2026: 2 contributions</title></path>
 <text x="170.5" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Mar</text>
 <text x="217.0" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Apr</text>
-<path d="M254.1,378.0V376.9Q254.1,373.3 257.7,373.3H257.7Q261.4,373.3 261.4,376.9V378.0Z" fill="#4F8CFF"><title>Week of May 3, 2026: 2 contributions</title></path>
+<path d="M254.1,378.0V377.9Q254.1,374.2 257.7,374.2H257.7Q261.4,374.2 261.4,377.9V378.0Z" fill="#4F8CFF"><title>Week of May 3, 2026: 2 contributions</title></path>
 <text x="254.1" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">May</text>
-<path d="M300.5,378.0V378.0Q300.5,375.6 302.9,375.6H305.4Q307.8,375.6 307.8,378.0V378.0Z" fill="#4F8CFF"><title>Week of Jun 7, 2026: 1 contributions</title></path>
+<path d="M300.5,378.0V378.0Q300.5,376.1 302.4,376.1H305.9Q307.8,376.1 307.8,378.0V378.0Z" fill="#4F8CFF"><title>Week of Jun 7, 2026: 1 contributions</title></path>
 <text x="300.5" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Jun</text>
 <text x="337.6" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Jul</text>
 <text x="374.8" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Aug</text>
-<path d="M393.3,378.0V360.5Q393.3,356.9 397.0,356.9H397.0Q400.6,356.9 400.6,360.5V378.0Z" fill="#4F8CFF"><title>Week of Aug 16, 2026: 9 contributions</title></path>
-<path d="M402.6,378.0V372.2Q402.6,368.6 406.3,368.6H406.3Q409.9,368.6 409.9,372.2V378.0Z" fill="#4F8CFF"><title>Week of Aug 23, 2026: 4 contributions</title></path>
+<path d="M393.3,378.0V357.2Q393.3,353.6 397.0,353.6H397.0Q400.6,353.6 400.6,357.2V378.0Z" fill="#4F8CFF"><title>Week of Aug 16, 2026: 13 contributions</title></path>
+<path d="M402.6,378.0V366.6Q402.6,363.0 406.3,363.0H406.3Q409.9,363.0 409.9,366.6V378.0Z" fill="#4F8CFF"><title>Week of Aug 23, 2026: 8 contributions</title></path>
 <text x="421.2" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Sep</text>
 <text x="458.3" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Oct</text>
 <text x="495.5" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Nov</text>
-<path d="M532.6,378.0V362.8Q532.6,359.2 536.2,359.2H536.2Q539.9,359.2 539.9,362.8V378.0Z" fill="#4F8CFF"><title>Week of Nov 29, 2026: 8 contributions</title></path>
-<path d="M541.9,378.0V313.5Q541.9,309.9 545.5,309.9H545.5Q549.2,309.9 549.2,313.5V378.0Z" fill="#4F8CFF"><title>Week of Dec 6, 2026: 29 contributions</title></path>
+<path d="M532.6,378.0V366.6Q532.6,363.0 536.2,363.0H536.2Q539.9,363.0 539.9,366.6V378.0Z" fill="#4F8CFF"><title>Week of Nov 29, 2026: 8 contributions</title></path>
+<path d="M541.9,378.0V327.1Q541.9,323.5 545.5,323.5H545.5Q549.2,323.5 549.2,327.1V378.0Z" fill="#4F8CFF"><title>Week of Dec 6, 2026: 29 contributions</title></path>
 <text x="541.9" y="396" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" fill="#7F8BB0">Dec</text>
-<path d="M551.2,378.0V294.7Q551.2,291.1 554.8,291.1H554.8Q558.4,291.1 558.4,294.7V378.0Z" fill="#4F8CFF"><title>Week of Dec 13, 2026: 37 contributions</title></path>
-<path d="M560.4,378.0V351.1Q560.4,347.4 564.1,347.4H564.1Q567.7,347.4 567.7,351.1V378.0Z" fill="#4F8CFF"><title>Week of Dec 20, 2026: 13 contributions</title></path>
-<text x="554.8" y="284.1" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F1F4FF">37</text>
+<path d="M551.2,378.0V302.7Q551.2,299.0 554.8,299.0H554.8Q558.4,299.0 558.4,302.7V378.0Z" fill="#4F8CFF"><title>Week of Dec 13, 2026: 42 contributions</title></path>
+<path d="M560.4,378.0V355.3Q560.4,351.7 564.1,351.7H564.1Q567.7,351.7 567.7,355.3V378.0Z" fill="#4F8CFF"><title>Week of Dec 20, 2026: 14 contributions</title></path>
+<path d="M569.7,378.0V345.9Q569.7,342.3 573.4,342.3H573.4Q577.0,342.3 577.0,345.9V378.0Z" fill="#4F8CFF"><title>Week of Dec 27, 2026: 19 contributions</title></path>
+<text x="554.8" y="292.0" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F1F4FF">42</text>
 <rect x="612" y="226" width="352" height="186" rx="14" fill="#FFFFFF" fill-opacity=".03" stroke="#FFFFFF" stroke-opacity=".07"/>
 <text x="632" y="256" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="15" font-weight="600" fill="#F1F4FF">Languages<tspan font-weight="400" fill="#A3AECB"> · share across projects</tspan></text>
 <circle cx="638" cy="285.5" r="4.5" fill="#3572A5"/>
 <text x="650" y="290" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="13.5" fill="#F1F4FF">Python</text>
 <rect x="780" y="281" width="116" height="8" rx="4" fill="#FFFFFF" fill-opacity=".07"/>
-<rect x="780" y="281" width="85.2" height="8" rx="4" fill="#4F8CFF"/>
-<text x="944" y="290" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="12.5" fill="#A3AECB" style="font-variant-numeric:tabular-nums">73.4%</text>
+<rect x="780" y="281" width="85.6" height="8" rx="4" fill="#4F8CFF"/>
+<text x="944" y="290" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="12.5" fill="#A3AECB" style="font-variant-numeric:tabular-nums">73.8%</text>
 <circle cx="638" cy="310.5" r="4.5" fill="#F1E05A"/>
 <text x="650" y="315" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="13.5" fill="#F1F4FF">JavaScript</text>
 <rect x="780" y="306" width="116" height="8" rx="4" fill="#FFFFFF" fill-opacity=".07"/>
-<rect x="780" y="306" width="18.1" height="8" rx="4" fill="#4F8CFF"/>
-<text x="944" y="315" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="12.5" fill="#A3AECB" style="font-variant-numeric:tabular-nums">15.6%</text>
+<rect x="780" y="306" width="17.6" height="8" rx="4" fill="#4F8CFF"/>
+<text x="944" y="315" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="12.5" fill="#A3AECB" style="font-variant-numeric:tabular-nums">15.2%</text>
 <circle cx="638" cy="335.5" r="4.5" fill="#DA5B0B"/>
 <text x="650" y="340" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="13.5" fill="#F1F4FF">Jupyter Notebook</text>
 <rect x="780" y="331" width="116" height="8" rx="4" fill="#FFFFFF" fill-opacity=".07"/>
