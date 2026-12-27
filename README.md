@@ -2,9 +2,9 @@
 
 <img src="assets/header.svg" width="100%" alt="Beyza Nur Özdemir · Computer Engineering Student · Machine Learning & Data Engineering">
 
-<a href="https://portfolyositem.vercel.app"><img src="https://img.shields.io/badge/Portfolio-portfolyositem.vercel.app-7C5CFF?style=flat-square" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/beyza-nur-%C3%B6zdemir-830752319/"><img src="https://img.shields.io/badge/LinkedIn-Beyza%20Nur%20%C3%96zdemir-0A66C2?style=flat-square" alt="LinkedIn"></a>
-<a href="mailto:beyzanurozdemir2100@gmail.com"><img src="https://img.shields.io/badge/Email-beyzanurozdemir2100%40gmail.com-4F8CFF?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://portfolyositem.vercel.app"><img src="assets/badge-portfolio.svg" height="32" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/beyza-nur-%C3%B6zdemir-830752319/"><img src="assets/badge-linkedin.svg" height="32" alt="LinkedIn"></a>
+<a href="mailto:beyzanurozdemir2100@gmail.com"><img src="assets/badge-email.svg" height="32" alt="Email"></a>
 
 </div>
 
